@@ -1,16 +1,16 @@
 [versions]
-android-gradle-plugin = "9.3.2"
+android-gradle-plugin = "9.5.3"
 androidx-activityCompose = "1.13.0"
-androidx-lifecycle = "2.11.0"
-androidx-work = "2.11.2"
-unifiedpush_distributor = "0.7.6"
-unifiedpush_distributor_base = "0.7.6"
-unifiedpush_distributor_ui = "0.7.6"
-kotlin = "2.4.10"
-kotlinx_serializationJson = "1.11.0"
-ktlint = "14.2.0"
-okhttp = "5.5.0"
-composeBom = "2026.08.00"
+androidx-lifecycle = "2.11.1"
+androidx-work = "2.12.0"
+unifiedpush_distributor = "0.8.0"
+unifiedpush_distributor_base = "0.8.0"
+unifiedpush_distributor_ui = "0.8.0"
+kotlin = "2.5.0"
+kotlinx_serializationJson = "1.13.0"
+ktlint = "15.0.1"
+okhttp = "5.5.1"
+composeBom = "2026.12.00"
 
 [libraries]
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidx-activityCompose" }
