@@ -15,7 +15,7 @@ import okhttp3.Response
 import okhttp3.WebSocket
 import okhttp3.WebSocketListener
 import org.unifiedpush.android.distributor.ChannelCreationStatus
-import org.unifiedpush.android.distributor.ipc.ACTION_REFRESH_API_URL
+import org.unifiedpush.android.distributor.ipc.UI_ACTION_REFRESH_API_URL
 import org.unifiedpush.android.distributor.ipc.sendUiAction
 import org.unifiedpush.android.distributor.ui.R as LibR
 import org.unifiedpush.distributor.sunup.AppStore
@@ -203,7 +203,7 @@ class ServerConnection(private val context: Context, private val releaseLock: ()
                     Toast.LENGTH_SHORT
                 ).show()
             }
-            sendUiAction(context, ACTION_REFRESH_API_URL)
+            sendUiAction(context, UI_ACTION_REFRESH_API_URL)
             RestartWorker.run(context, delay = 0)
             return true
         }

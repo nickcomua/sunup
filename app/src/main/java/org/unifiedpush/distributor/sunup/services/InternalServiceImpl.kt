@@ -7,7 +7,7 @@ import org.unifiedpush.android.distributor.MigrationManager
 import org.unifiedpush.android.distributor.SourceManager
 import org.unifiedpush.android.distributor.UnifiedPushDistributor
 import org.unifiedpush.android.distributor.WorkerCompanion
-import org.unifiedpush.android.distributor.ipc.ACTION_REFRESH_API_URL
+import org.unifiedpush.android.distributor.ipc.UI_ACTION_REFRESH_API_URL
 import org.unifiedpush.android.distributor.ipc.handler.IAccount
 import org.unifiedpush.android.distributor.ipc.handler.IApi
 import org.unifiedpush.android.distributor.ipc.sendUiAction
@@ -62,7 +62,7 @@ class InternalServiceImpl : InternalService() {
             } ?: run {
                 AppStore(context).apiUrl = BuildConfig.DEFAULT_API_URL
                 restartWorker().restart()
-                sendUiAction(context, ACTION_REFRESH_API_URL)
+                sendUiAction(context, UI_ACTION_REFRESH_API_URL)
             }
         }
 
