@@ -36,8 +36,8 @@ configure<ApplicationExtension> {
         applicationId = "org.unifiedpush.distributor.sunup"
         minSdk = 24
         targetSdk = 37
-        versionCode = 24
-        versionName = "1.3.3"
+        versionCode = 25
+        versionName = "1.4.0-rc1"
 
         // buildConfigField("String", "DEFAULT_API_URL", "\"http://10.0.2.2:8088\"")
         buildConfigField("String", "DEFAULT_API_URL", "\"https://push.services.mozilla.com\"")

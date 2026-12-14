@@ -1,0 +1,3 @@
+- Enable migration feature
+- Add permission to local server on local network
+- Bump dependencies
