@@ -131,7 +131,7 @@ class ServerConnection(private val context: Context, private val releaseLock: ()
         sendMessage(
             context,
             message.channelID,
-            Base64.decode(message.data, Base64.URL_SAFE)
+            withAesgcmHeaders(Base64.decode(message.data, Base64.URL_SAFE), message.headers)
         )
         ClientMessage.Ack(
             arrayOf(ClientMessage.ClientAck(message.channelID, message.version))
